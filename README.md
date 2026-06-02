@@ -68,8 +68,8 @@ Need results piped into your own pipeline, scheduler, or data warehouse? This re
 1. **Clone this repository**
 
    ```bash
-   git clone https://github.com/tomba-io/tomba-bigcartel-store-email-finder.git
-   cd tomba-bigcartel-store-email-finder
+   git clone https://github.com/tomba-io/bigcartel-store-email-finder.git
+   cd bigcartel-store-email-finder
    ```
 
 2. **Install dependencies**
