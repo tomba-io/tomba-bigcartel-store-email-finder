@@ -1,0 +1,52 @@
+{
+    "data": {
+        "email": {
+            "email": "miscscoops@bigcartel.com",
+            "result": "undeliverable",
+            "status": "invalid",
+            "score": 13,
+            "smtp_provider": "Google Workspace",
+            "mx": {
+                "records": [
+                    "aspmx.l.google.com",
+                    "alt1.aspmx.l.google.com",
+                    "alt2.aspmx.l.google.com",
+                    "aspmx2.googlemail.com",
+                    "aspmx3.googlemail.com"
+                ]
+            },
+            "mx_check": true,
+            "smtp_server": true,
+            "smtp_check": true,
+            "accept_all": false,
+            "greylisted": false,
+            "block": false,
+            "gibberish": false,
+            "disposable": false,
+            "webmail": false,
+            "regex": true,
+            "whois": {
+                "registrar_name": "tucows domains inc.",
+                "referral_url": "http://www.tucows.com",
+                "created_date": "2005-12-19T18:38:29+01:00"
+            }
+        },
+        "sources": [
+            {
+                "uri": "https://www.tiktok.com/",
+                "website_url": "www.tiktok.com",
+                "extracted_on": "2024-04-11T19:01:02+02:00",
+                "last_seen_on": "2024-04-11T21:03:54+02:00",
+                "still_on_page": true
+            },
+            {
+                "uri": "https://www.tiktok.com/@xitlalicth77",
+                "website_url": "www.tiktok.com",
+                "extracted_on": "2024-04-11T19:01:02+02:00",
+                "last_seen_on": "2024-04-11T22:33:34+02:00",
+                "still_on_page": true
+            }
+        ],
+        "phone_data": []
+    }
+}

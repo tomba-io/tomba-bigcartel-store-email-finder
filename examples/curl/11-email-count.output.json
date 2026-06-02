@@ -1,0 +1,35 @@
+{
+    "data": {
+        "total": 219,
+        "personal_emails": 196,
+        "generic_emails": 23,
+        "department": {
+            "engineering": 2,
+            "finance": 3,
+            "hr": 1,
+            "it": 1,
+            "marketing": 4,
+            "operations": 2,
+            "management": 9,
+            "sales": 0,
+            "legal": 0,
+            "support": 5,
+            "communication": 0,
+            "executive": 3,
+            "accounting": 0,
+            "administrative": 0,
+            "diversity": 0,
+            "facilities": 0,
+            "pr": 1,
+            "security": 3,
+            "software": 4,
+            "warehouse": 0
+        },
+        "seniority": {
+            "junior": 3,
+            "senior": 9,
+            "executive": 3
+        }
+    },
+    "website_id": 9070243
+}

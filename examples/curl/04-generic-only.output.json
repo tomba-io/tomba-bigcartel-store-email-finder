@@ -1,0 +1,376 @@
+{
+    "data": {
+        "organization": {
+            "website_url": "bigcartel.com",
+            "organization": "Big Cartel",
+            "location": {
+                "country": "US",
+                "city": "Salt Lake City",
+                "state": "Utah",
+                "street_address": null,
+                "postal_code": "84111"
+            },
+            "social_links": {
+                "twitter_url": "https://twitter.com/shop9seven",
+                "facebook_url": "https://www.facebook.com/bigcartel",
+                "linkedin_url": "https://www.linkedin.com/company/2184625",
+                "instagram_url": null,
+                "github_url": null,
+                "youtube_url": null,
+                "pinterest_url": null,
+                "tiktok_url": null
+            },
+            "disposable": false,
+            "webmail": false,
+            "phone_number": true,
+            "industries": "Information Technology and Services",
+            "founded": "2005",
+            "company_size": "11-50",
+            "company_type": "privately held",
+            "revenue": "$1M-$10M",
+            "accept_all": false,
+            "description": "we create simple tools and resources for artists to build unique online stores and run creative businesses. we believe in the artist. we also believe in building a company that cares about and supports it\u2019s people both in and out of work.",
+            "pattern": "{first}",
+            "total_similar": 19,
+            "keywords": null,
+            "ranking": 2256,
+            "whois": {
+                "registrar_name": "tucows domains inc.",
+                "created_date": "2005-12-19T18:38:29+01:00",
+                "referral_url": "http://www.tucows.com"
+            },
+            "last_updated": "2026-01-27T12:58:45+01:00"
+        },
+        "emails": [
+            {
+                "email": "www.adalimeillustrations@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "generic",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 52,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://www.waspsstudios.org.uk/event_type/buy-sell/",
+                        "website_url": "www.waspsstudios.org.uk",
+                        "extracted_on": "2025-10-15T07:54:26+02:00",
+                        "last_seen_on": "2026-03-04T19:15:50+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://www.waspsstudios.org.uk/events/spring-clean-artists-and-makers-market/",
+                        "website_url": "www.waspsstudios.org.uk",
+                        "extracted_on": "2026-04-13T06:21:48+02:00",
+                        "last_seen_on": "2026-05-17T01:37:24+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "www.keyoncextensions@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "generic",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 52,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://www.tiktok.com/",
+                        "website_url": "www.tiktok.com",
+                        "extracted_on": "2024-04-11T19:01:02+02:00",
+                        "last_seen_on": "2024-04-11T21:21:32+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://www.tiktok.com/@keyoncemariee",
+                        "website_url": "www.tiktok.com",
+                        "extracted_on": "2024-04-11T19:01:02+02:00",
+                        "last_seen_on": "2024-04-11T22:25:27+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "www.casandersen@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "generic",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 53,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://casandersen.blogspot.com/2014/04/diy-plastic-bag.html",
+                        "website_url": "casandersen.blogspot.com",
+                        "extracted_on": "2024-09-13T21:20:53+02:00",
+                        "last_seen_on": "2024-11-29T00:21:22+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "http://casandersen.blogspot.com/2014/04/diy-plastic-bag.html",
+                        "website_url": "casandersen.blogspot.com",
+                        "extracted_on": "2024-09-16T08:12:38+02:00",
+                        "last_seen_on": "2024-12-08T22:58:16+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://casandersen.blogspot.com/2014/04/",
+                        "website_url": "casandersen.blogspot.com",
+                        "extracted_on": "2024-11-05T22:37:29+01:00",
+                        "last_seen_on": "2024-12-24T01:59:20+01:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "support@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": true,
+                "type": "generic",
+                "country": null,
+                "position": null,
+                "department": "support",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 100,
+                "verification": {
+                    "date": "2026-02-09T00:00:00+01:00",
+                    "status": "valid"
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://resistinghate.org/guide-to-deplatforming-nsbm-bands/",
+                        "website_url": "resistinghate.org",
+                        "extracted_on": "2020-12-31T18:42:00+01:00",
+                        "last_seen_on": "2021-01-27T02:35:14+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://pulleyapp.com/agreement",
+                        "website_url": "pulleyapp.com",
+                        "extracted_on": "2021-01-03T22:12:33+01:00",
+                        "last_seen_on": "2021-01-28T11:27:28+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://pulleyapp.com/privacy",
+                        "website_url": "pulleyapp.com",
+                        "extracted_on": "2021-01-03T22:12:34+01:00",
+                        "last_seen_on": "2021-01-28T11:27:28+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://pulleyapp.com/terms",
+                        "website_url": "pulleyapp.com",
+                        "extracted_on": "2021-01-03T22:12:34+01:00",
+                        "last_seen_on": "2021-01-28T11:27:28+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://apkcombo.com/es-es/big-cartel/com.bigcartel.pocketshop/",
+                        "website_url": "apkcombo.com",
+                        "extracted_on": "2021-02-01T13:34:48+01:00",
+                        "last_seen_on": "2024-12-19T09:34:05+01:00",
+                        "still_on_page": false
+                    },
+                    {
+                        "uri": "https://kranemusic.com",
+                        "website_url": "kranemusic.com",
+                        "extracted_on": "2021-06-27T12:11:25+02:00",
+                        "last_seen_on": "2021-07-08T00:39:25+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "http://www.audentia.fr/annuaire-twitter/Twitter-U.S.htm",
+                        "website_url": "www.audentia.fr",
+                        "extracted_on": "2021-07-21T17:35:18+02:00",
+                        "last_seen_on": "2021-07-22T03:10:08+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "http://www.audentia.fr/annuaire-twitter/Twitter-Fondatrice.htm",
+                        "website_url": "www.audentia.fr",
+                        "extracted_on": "2021-07-21T17:35:19+02:00",
+                        "last_seen_on": "2021-07-22T03:10:14+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "http://www.audentia.fr/annuaire-twitter/Twitter-Innovation.htm",
+                        "website_url": "www.audentia.fr",
+                        "extracted_on": "2021-07-21T17:35:19+02:00",
+                        "last_seen_on": "2021-07-22T03:10:18+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://fortunelords.com/big-cartel-vs-shopify/",
+                        "website_url": "fortunelords.com",
+                        "extracted_on": "2021-08-20T20:56:44+02:00",
+                        "last_seen_on": "2021-10-30T01:45:20+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://help.bigcartel.com/contact",
+                        "website_url": "help.bigcartel.com",
+                        "extracted_on": "2021-10-22T03:54:22+02:00",
+                        "last_seen_on": "2021-10-30T07:50:52+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://appadvice.com/collection/best-apps-to-prepare-for-the-holidays",
+                        "website_url": "appadvice.com",
+                        "extracted_on": "2021-12-22T15:30:05+01:00",
+                        "last_seen_on": "2021-12-23T06:25:09+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://findsun.net/p-733443/big-cartel",
+                        "website_url": "findsun.net",
+                        "extracted_on": "2022-02-05T09:41:07+01:00",
+                        "last_seen_on": "2024-12-18T16:00:13+01:00",
+                        "still_on_page": false
+                    },
+                    {
+                        "uri": "https://popupsmart.com/blog/big-cartel-vs-shopify",
+                        "website_url": "popupsmart.com",
+                        "extracted_on": "2022-02-19T07:21:23+01:00",
+                        "last_seen_on": "2022-02-19T20:42:08+01:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://worldsitelink.com/email_by_domain/58718",
+                        "website_url": "worldsitelink.com",
+                        "extracted_on": "2022-04-14T04:12:58+02:00",
+                        "last_seen_on": "2024-12-18T14:49:10+01:00",
+                        "still_on_page": false
+                    },
+                    {
+                        "uri": "https://to-email.com/find-email/33dcfb7e8db4d0476dc71a24de11ba88",
+                        "website_url": "to-email.com",
+                        "extracted_on": "2022-06-08T16:28:51+02:00",
+                        "last_seen_on": "2024-12-18T15:26:11+01:00",
+                        "still_on_page": false
+                    },
+                    {
+                        "uri": "https://to-email.com/find-email/00b046004cdb99ccf6a4b397f40b1100",
+                        "website_url": "to-email.com",
+                        "extracted_on": "2022-06-08T12:53:41+02:00",
+                        "last_seen_on": "2024-12-18T15:26:11+01:00",
+                        "still_on_page": false
+                    },
+                    {
+                        "uri": "https://to-email.com/find-email/a7d19ef58d1fdc18e9a9f7d230315167",
+                        "website_url": "to-email.com",
+                        "extracted_on": "2022-06-21T01:08:33+02:00",
+                        "last_seen_on": "2024-12-18T15:26:11+01:00",
+                        "still_on_page": false
+                    },
+                    {
+                        "uri": "https://www.allusacustomerservicephonenumbers.com/2022/03/big-cartel-customer-service-phone-number.html",
+                        "website_url": "www.allusacustomerservicephonenumbers.com",
+                        "extracted_on": "2023-04-13T00:05:51+02:00",
+                        "last_seen_on": "2023-04-17T14:28:25+02:00",
+                        "still_on_page": true
+                    },
+                    {
+                        "uri": "https://app.tomba.io/verify/support@bigcartel.com",
+                        "website_url": "app.tomba.io",
+                        "extracted_on": "2023-12-20T21:25:22+01:00",
+                        "last_seen_on": "2023-12-20T21:25:22+01:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "www.sheapurity@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "generic",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://sexychallenges2.blogspot.com/2015/02/",
+                        "website_url": "sexychallenges2.blogspot.com",
+                        "extracted_on": "2025-03-20T09:04:10+01:00",
+                        "last_seen_on": "2026-05-16T18:24:23+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            }
+        ]
+    },
+    "meta": {
+        "total": 23,
+        "pageSize": 5,
+        "current": 1,
+        "total_pages": 5,
+        "params": {
+            "domain": "bigcartel.com",
+            "company": "",
+            "page": 1,
+            "limit": 5,
+            "department": null,
+            "country": null,
+            "type": "generic",
+            "live": false,
+            "enrich_mobile": false,
+            "webhook_url": null
+        }
+    }
+}

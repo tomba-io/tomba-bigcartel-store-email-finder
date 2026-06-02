@@ -1,0 +1,215 @@
+{
+    "data": {
+        "organization": {
+            "website_url": "bigcartel.com",
+            "organization": "Big Cartel",
+            "location": {
+                "country": "US",
+                "city": "Salt Lake City",
+                "state": "Utah",
+                "street_address": null,
+                "postal_code": "84111"
+            },
+            "social_links": {
+                "twitter_url": "https://twitter.com/shop9seven",
+                "facebook_url": "https://www.facebook.com/bigcartel",
+                "linkedin_url": "https://www.linkedin.com/company/2184625",
+                "instagram_url": null,
+                "github_url": null,
+                "youtube_url": null,
+                "pinterest_url": null,
+                "tiktok_url": null
+            },
+            "disposable": false,
+            "webmail": false,
+            "phone_number": true,
+            "industries": "Information Technology and Services",
+            "founded": "2005",
+            "company_size": "11-50",
+            "company_type": "privately held",
+            "revenue": "$1M-$10M",
+            "accept_all": false,
+            "description": "we create simple tools and resources for artists to build unique online stores and run creative businesses. we believe in the artist. we also believe in building a company that cares about and supports it\u2019s people both in and out of work.",
+            "pattern": "{first}",
+            "total_similar": 19,
+            "keywords": null,
+            "ranking": 2256,
+            "whois": {
+                "registrar_name": "tucows domains inc.",
+                "created_date": "2005-12-19T18:38:29+01:00",
+                "referral_url": "http://www.tucows.com"
+            },
+            "last_updated": "2026-01-27T12:58:45+01:00"
+        },
+        "emails": [
+            {
+                "email": "victoriasherbalcafe@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://www.victoriasherbalcafe.com",
+                        "website_url": "www.victoriasherbalcafe.com",
+                        "extracted_on": "2022-09-16T21:39:45+02:00",
+                        "last_seen_on": "2022-12-12T17:09:57+01:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "smouldav@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://scrab.in/test-csv",
+                        "website_url": "scrab.in",
+                        "extracted_on": "2021-12-22T13:38:30+01:00",
+                        "last_seen_on": "2022-07-13T01:02:53+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "moncherluxe@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://moncherluxe.bigcartel.com",
+                        "website_url": "moncherluxe.bigcartel.com",
+                        "extracted_on": "2022-09-16T21:39:45+02:00",
+                        "last_seen_on": "2022-12-13T10:46:51+01:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "kosybillsandbites@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://learnwithdexa.com/acting-ethically-pm-course-discussion/",
+                        "website_url": "learnwithdexa.com",
+                        "extracted_on": "2025-08-04T09:08:08+02:00",
+                        "last_seen_on": "2025-08-29T08:24:20+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "isobelbea@bigcartel.com",
+                "first_name": null,
+                "last_name": null,
+                "full_name": "",
+                "gender": null,
+                "phone_number": false,
+                "type": "personal",
+                "country": null,
+                "position": null,
+                "department": "",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": null,
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://www.bowerpowerblog.com/pennsylvania-travel-diary/",
+                        "website_url": "www.bowerpowerblog.com",
+                        "extracted_on": "2024-11-02T09:02:57+01:00",
+                        "last_seen_on": "2026-06-02T00:31:48+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            }
+        ]
+    },
+    "meta": {
+        "total": 219,
+        "pageSize": 5,
+        "current": 2,
+        "total_pages": 44,
+        "params": {
+            "domain": "bigcartel.com",
+            "company": "",
+            "page": 2,
+            "limit": 5,
+            "department": null,
+            "country": null,
+            "type": "all",
+            "live": false,
+            "enrich_mobile": false,
+            "webhook_url": null
+        }
+    }
+}

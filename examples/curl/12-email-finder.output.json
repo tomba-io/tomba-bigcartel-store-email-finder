@@ -1,0 +1,34 @@
+{
+    "data": {
+        "email": "matt@bigcartel.com",
+        "first_name": "Matt",
+        "last_name": "Wigham",
+        "full_name": "Matt Wigham",
+        "website_url": "bigcartel.com",
+        "company": "Big Cartel",
+        "pattern": null,
+        "department": null,
+        "type": null,
+        "position": "",
+        "country": null,
+        "gender": null,
+        "twitter": null,
+        "linkedin": "",
+        "score": 99,
+        "accept_all": null,
+        "phone_number": false,
+        "verification": {
+            "date": "2026-06-02T14:00:52.127342698+02:00",
+            "status": "valid"
+        },
+        "sources": [
+            {
+                "uri": "https://app.tomba.io/verify/matt@bigcartel.com",
+                "website_url": "tomba.io",
+                "extracted_on": "2026-06-02T14:00:52.128520094+02:00",
+                "last_seen_on": "2026-06-02T14:00:52.128520154+02:00",
+                "still_on_page": true
+            }
+        ]
+    }
+}

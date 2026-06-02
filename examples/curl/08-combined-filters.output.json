@@ -1,0 +1,177 @@
+{
+    "data": {
+        "organization": {
+            "website_url": "bigcartel.com",
+            "organization": "Big Cartel",
+            "location": {
+                "country": "US",
+                "city": "Salt Lake City",
+                "state": "Utah",
+                "street_address": null,
+                "postal_code": "84111"
+            },
+            "social_links": {
+                "twitter_url": "https://twitter.com/shop9seven",
+                "facebook_url": "https://www.facebook.com/bigcartel",
+                "linkedin_url": "https://www.linkedin.com/company/2184625",
+                "instagram_url": null,
+                "github_url": null,
+                "youtube_url": null,
+                "pinterest_url": null,
+                "tiktok_url": null
+            },
+            "disposable": false,
+            "webmail": false,
+            "phone_number": true,
+            "industries": "Information Technology and Services",
+            "founded": "2005",
+            "company_size": "11-50",
+            "company_type": "privately held",
+            "revenue": "$1M-$10M",
+            "accept_all": false,
+            "description": "we create simple tools and resources for artists to build unique online stores and run creative businesses. we believe in the artist. we also believe in building a company that cares about and supports it\u2019s people both in and out of work.",
+            "pattern": "{first}",
+            "total_similar": 19,
+            "keywords": null,
+            "ranking": 2256,
+            "whois": {
+                "registrar_name": "tucows domains inc.",
+                "created_date": "2005-12-19T18:38:29+01:00",
+                "referral_url": "http://www.tucows.com"
+            },
+            "last_updated": "2026-01-27T12:58:45+01:00"
+        },
+        "emails": [
+            {
+                "email": "odessa@bigcartel.com",
+                "first_name": "Odessa",
+                "last_name": "Bowden",
+                "full_name": "Odessa Bowden",
+                "gender": "female",
+                "phone_number": true,
+                "type": "personal",
+                "country": "US",
+                "position": "Owner, Nobody Jones Boutique",
+                "department": "executive",
+                "seniority": null,
+                "twitter": null,
+                "linkedin": "https://www.linkedin.com/in/odessa-bowden-0b38464",
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://tomba.io/robot",
+                        "website_url": "tomba.io",
+                        "extracted_on": "2025-07-01T15:01:12+02:00",
+                        "last_seen_on": "2025-07-02T02:16:55+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "lacey@bigcartel.com",
+                "first_name": "Lacey",
+                "last_name": "Coover",
+                "full_name": "Lacey Coover",
+                "gender": "female",
+                "phone_number": false,
+                "type": "personal",
+                "country": "US",
+                "position": "co owner",
+                "department": "executive",
+                "seniority": "owner",
+                "twitter": null,
+                "linkedin": "https://www.linkedin.com/in/lacey-coover-3405488",
+                "score": 51,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://www.google.com/search?q=site:linkedin.com%20lacey%20coover",
+                        "website_url": "google.com",
+                        "extracted_on": "2026-06-02T14:00:46.975172331+02:00",
+                        "last_seen_on": "2026-06-02T14:00:46.975172391+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "matt@bigcartel.com",
+                "first_name": "Matt",
+                "last_name": "Wigham",
+                "full_name": "Matt Wigham",
+                "gender": "male",
+                "phone_number": false,
+                "type": "personal",
+                "country": "US",
+                "position": "founder ceo",
+                "department": "executive",
+                "seniority": "founder",
+                "twitter": null,
+                "linkedin": null,
+                "score": 100,
+                "verification": {
+                    "date": "2023-05-31T00:00:00+02:00",
+                    "status": "valid"
+                },
+                "phone_data": [],
+                "sources": [
+                    {
+                        "uri": "https://app.tomba.io/verify/matt",
+                        "website_url": "tomba.io",
+                        "extracted_on": "2026-06-02T14:00:46.975620029+02:00",
+                        "last_seen_on": "2026-06-02T14:00:46.97562008+02:00",
+                        "still_on_page": true
+                    }
+                ]
+            },
+            {
+                "email": "randy@bigcartel.com",
+                "first_name": "Randy",
+                "last_name": "Ellis",
+                "full_name": "Randy Ellis",
+                "gender": "male",
+                "phone_number": false,
+                "type": "personal",
+                "country": "US",
+                "position": "co owner founder",
+                "department": "executive",
+                "seniority": "owner",
+                "twitter": null,
+                "linkedin": null,
+                "score": 50,
+                "verification": {
+                    "date": null,
+                    "status": null
+                },
+                "phone_data": [],
+                "sources": []
+            }
+        ]
+    },
+    "meta": {
+        "total": 43,
+        "pageSize": 5,
+        "current": 1,
+        "total_pages": 40,
+        "params": {
+            "domain": "bigcartel.com",
+            "company": "",
+            "page": 1,
+            "limit": 5,
+            "department": "executive",
+            "country": "US",
+            "type": "personal",
+            "live": false,
+            "enrich_mobile": false,
+            "webhook_url": null
+        }
+    }
+}
